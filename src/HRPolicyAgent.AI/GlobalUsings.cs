@@ -1,0 +1,14 @@
+global using Azure;
+global using Azure.AI.OpenAI;
+global using HRPolicyAgent.AI.Configuration;
+global using HRPolicyAgent.AI.Kernel;
+global using HRPolicyAgent.AI.Prompts;
+global using HRPolicyAgent.Core.Interfaces;
+global using HRPolicyAgent.Shared.Configuration;
+global using HRPolicyAgent.Shared.Constants;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;
+global using Microsoft.SemanticKernel;
+global using Microsoft.SemanticKernel.ChatCompletion;
+global using OpenAI.Chat;
+global using OpenAI.Embeddings;

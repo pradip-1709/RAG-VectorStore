@@ -1,0 +1,64 @@
+### HR Policy Agent - Sample Requests
+### Use with Visual Studio .http file runner or REST Client extension
+
+@baseUrl = http://localhost:5077
+
+# -------------------------------------------------------
+# 1. Ask about annual leave
+# -------------------------------------------------------
+POST {{baseUrl}}/api/hr/ask
+Content-Type: application/json
+
+{
+  "question": "How many days of annual leave am I entitled to?"
+}
+
+###
+
+# -------------------------------------------------------
+# 2. Ask about sick leave
+# -------------------------------------------------------
+POST {{baseUrl}}/api/hr/ask
+Content-Type: application/json
+
+{
+  "question": "What is the sick leave policy?"
+}
+
+###
+
+# -------------------------------------------------------
+# 3. Ask about remote work
+# -------------------------------------------------------
+POST {{baseUrl}}/api/hr/ask
+Content-Type: application/json
+
+{
+  "question": "Can I work from home? How many days per week?"
+}
+
+###
+
+# -------------------------------------------------------
+# 4. Ask something NOT in the policy (anti-hallucination test)
+# -------------------------------------------------------
+POST {{baseUrl}}/api/hr/ask
+Content-Type: application/json
+
+{
+  "question": "What is the company's stock option vesting schedule?"
+}
+
+###
+
+# -------------------------------------------------------
+# 5. Empty question — should return 400 Bad Request
+# -------------------------------------------------------
+POST {{baseUrl}}/api/hr/ask
+Content-Type: application/json
+
+{
+  "question": ""
+}
+
+###

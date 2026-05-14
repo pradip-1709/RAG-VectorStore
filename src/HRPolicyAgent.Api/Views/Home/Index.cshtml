@@ -1,0 +1,27 @@
+@model HRPolicyAgent.Api.Models.AskViewModel
+@{
+    ViewData["Title"] = "Ask HR";
+}
+
+<div class="container">
+    <h1>Ask the HR Policy Agent</h1>
+    <p class="subtitle">Ask any question about company HR policies and get a grounded answer.</p>
+
+    <form asp-action="Index" method="post">
+        <div class="form-group">
+            <label asp-for="Question"></label>
+            <textarea asp-for="Question" rows="3" placeholder="e.g. How many days of annual leave am I entitled to?"></textarea>
+            <span asp-validation-for="Question" class="validation-error"></span>
+        </div>
+        <button type="submit">Ask</button>
+    </form>
+
+    @if (Model.Answer is not null)
+    {
+        <div class="answer-box">
+            <h2>Answer</h2>
+            <p class="answer-text">@Model.Answer</p>
+            <p class="meta">Generated at @Model.GeneratedAt?.ToString("f") UTC</p>
+        </div>
+    }
+</div>

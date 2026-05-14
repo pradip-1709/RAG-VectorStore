@@ -1,0 +1,10 @@
+global using HRPolicyAgent.AI.Configuration;
+global using HRPolicyAgent.AI.Services;
+global using HRPolicyAgent.Api.Models;
+global using HRPolicyAgent.Core.Interfaces;
+global using HRPolicyAgent.Ingestion;
+global using HRPolicyAgent.Ingestion.Chunking;
+global using HRPolicyAgent.Shared.Configuration;
+global using HRPolicyAgent.VectorStore.Configuration;
+global using HRPolicyAgent.VectorStore.Services;
+global using Microsoft.AspNetCore.Mvc;

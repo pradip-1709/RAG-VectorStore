@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HRPolicyAgent.AI/HRPolicyAgent.AI.csproj" />
+    <Project Path="src/HRPolicyAgent.Api/HRPolicyAgent.Api.csproj" />
+    <Project Path="src/HRPolicyAgent.Core/HRPolicyAgent.Core.csproj" />
+    <Project Path="src/HRPolicyAgent.Ingestion/HRPolicyAgent.Ingestion.csproj" />
+    <Project Path="src/HRPolicyAgent.Shared/HRPolicyAgent.Shared.csproj" />
+    <Project Path="src/HRPolicyAgent.VectorStore/HRPolicyAgent.VectorStore.csproj" />
+  </Folder>
+</Solution>

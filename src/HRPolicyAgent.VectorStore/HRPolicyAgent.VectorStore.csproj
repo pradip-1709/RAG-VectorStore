@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Azure AI Search for vector search -->
+    <PackageReference Include="Azure.Search.Documents" Version="11.6.0" />
+    <!-- Azure OpenAI for generating query embeddings -->
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HRPolicyAgent.Core\HRPolicyAgent.Core.csproj" />
+    <ProjectReference Include="..\HRPolicyAgent.Shared\HRPolicyAgent.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+global using Azure;
+global using Azure.AI.OpenAI;
+global using Azure.Search.Documents;
+global using Azure.Search.Documents.Models;
+global using HRPolicyAgent.Core.Entities;
+global using HRPolicyAgent.Core.Interfaces;
+global using HRPolicyAgent.Ingestion.Chunking;
+global using HRPolicyAgent.Ingestion.Embeddings;
+global using HRPolicyAgent.Ingestion.Storage;
+global using HRPolicyAgent.Shared.Configuration;
+global using HRPolicyAgent.Shared.Constants;
+global using HRPolicyAgent.VectorStore.Configuration;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;
+global using OpenAI.Embeddings;

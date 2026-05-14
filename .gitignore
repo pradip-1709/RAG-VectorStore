@@ -1,0 +1,19 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CopilotSnapshots
+/.vs/HRPolicyAgent/CopilotIndices
+/.vs
+/src/HRPolicyAgent.AI/bin/Debug/net10.0
+/src/HRPolicyAgent.Api/bin/Debug/net10.0
+/src/HRPolicyAgent.Core/bin/Debug/net10.0
+/src/HRPolicyAgent.Ingestion/bin/Debug/net10.0
+/src/HRPolicyAgent.Shared/bin/Debug/net10.0
+/src/HRPolicyAgent.VectorStore/bin/Debug/net10.0
+/src/HRPolicyAgent.VectorStore/obj
+/src/HRPolicyAgent.Shared/obj
+/src/HRPolicyAgent.Ingestion/obj
+/src/HRPolicyAgent.Core/obj
+/src/HRPolicyAgent.Api/obj
+/src/HRPolicyAgent.AI/obj
